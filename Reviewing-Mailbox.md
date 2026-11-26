@@ -1,7 +1,7 @@
 ---
 layout: NewLayout
 title: Welcome to Braintree Support
-description: Support and documentation for Braintree's Mailbox Monintor for Microsoft Dynamics 365 Business Central
+description: Support and documentation for Braintree's Mailbox Monitor for Microsoft Dynamics 365 Business Central
 ---
 
 # Review Mail Messages
