@@ -5,11 +5,11 @@ description: Support and documentation for Braintree's Mailbox Monintor for Micr
 ---
 
 # Mailbox Monitor
-What it does
+The Braitnree Mailbox Monitor is an easy-to-configure tool, which integrates Microsoft Outlook mail directly into your Business Central processes.
 
 
 ## [Configuration](Configuration.MD)
 
-## [Setting up Pages](PageSetups.MD)
+## [Setting up a mailbox](Setup-Mailbox.MD)
 
-## [Walkthrough](PageSetupWalkthrough.MD)
+## [Walkthrough: Integrate mail with a business process](Walkthrough.MD)
